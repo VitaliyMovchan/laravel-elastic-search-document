@@ -1,5 +1,5 @@
 {
-  "name": "laravel/elastic-search/document",
+  "name": "laravel/elastic-search-document",
   "type": "project",
   "repositories": [
     {
