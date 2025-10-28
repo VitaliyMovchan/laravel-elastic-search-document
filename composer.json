@@ -1,0 +1,29 @@
+{
+  "name": "laravel/elastic-search/document",
+  "type": "project",
+  "repositories": [
+    {
+      "url": "https://github.com/vitalii-movchan/laravel-retry-manager",
+      "type": "git"
+    }
+  ],
+  "require": {
+    "php": "^8.2",
+    "illuminate/collections": "^12.35",
+    "illuminate/log": "^12.36",
+    "elasticsearch/elasticsearch": "^9.1",
+    "laravel/retry-manager": "dev-main"
+  },
+  "autoload": {
+    "psr-4": {
+      "Elastic\\Elasticsearch\\Document\\": "src/"
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "config": {
+    "allow-plugins": {
+      "php-http/discovery": true
+    }
+  }
+}
